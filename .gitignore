@@ -1,0 +1,5 @@
+*.pdf
+*.pem
+*.key
+*.enc
+.DS_Store
